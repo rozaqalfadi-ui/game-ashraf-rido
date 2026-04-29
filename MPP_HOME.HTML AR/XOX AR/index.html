@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XOX Arena</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME -->
+<section id="homePage" class="page">
+  <div class="glass">
+    <h2>🏠 Beranda</h2>
+
+    <input type="text" id="homeName" placeholder="Masukkan Nama Anda">
+
+    <button onclick="handleClick(()=>showPage('modePage'))">Mulai Game</button>
+
+    <h3 style="margin-top:20px;">📊 Riwayat Game</h3>
+    <div id="historyBox" class="history-box"></div>
+
+    <button onclick="handleClick(resetHistory)">Reset Riwayat</button>
+  </div>
+</section>
+
+<!-- MODE -->
+<section id="modePage" class="page hidden">
+  <div class="glass">
+    <h2>Pilih Mode</h2>
+    <button onclick="handleClick(()=>chooseMode('computer'))">Vs Komputer</button>
+    <button onclick="handleClick(()=>chooseMode('friend'))">Vs Teman</button>
+    <button onclick="handleClick(()=>showPage('homePage'))">Kembali</button>
+  </div>
+</section>
+
+<!-- NAME -->
+<section id="namePage" class="page hidden">
+  <div class="glass">
+    <h2>Masukkan Nama</h2>
+
+    <div id="singlePlayer">
+      <input type="text" id="player1" placeholder="Nama Player">
+    </div>
+
+    <div id="twoPlayers" class="hidden">
+      <input type="text" id="playerOne" placeholder="Player 1">
+      <input type="text" id="playerTwo" placeholder="Player 2">
+    </div>
+
+    <button onclick="handleClick(startGame)">Mulai</button>
+  </div>
+</section>
+
+<!-- GAME -->
+<section id="gamePage" class="page hidden">
+  <div class="glass game-box">
+    <h2 id="turnInfo"></h2>
+    <div class="board" id="board"></div>
+
+    <div class="game-buttons">
+      <button onclick="handleClick(resetGame)">Main Lagi</button>
+      <button onclick="handleClick(()=>showPage('homePage'))">Kembali</button>
+    </div>
+  </div>
+</section>
+
+<!-- RESULT -->
+<div id="resultPopup" class="result-popup hidden">
+  <div class="result-content">
+    <div id="resultEmoji" class="emoji"></div>
+    <h2 id="resultText"></h2>
+    <button onclick="handleClick(resetGame)">Main Lagi</button>
+  </div>
+</div>
+
+<!-- 🔊 SPEAKER KANAN BAWAH -->
+<div id="soundControl" onclick="toggleSound()">🔊</div>
+
+<!-- AUDIO -->
+<audio id="clickSound" src="click.wav" preload="auto"></audio>
+<audio id="winSound" src="winn.wav" preload="auto"></audio>
+<audio id="loseSound" src="lose.wav" preload="auto"></audio>
+<audio id="drawSound" src="draw.wav" preload="auto"></audio>
+<audio id="bgMusic" src="beck.mp3" preload="auto" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

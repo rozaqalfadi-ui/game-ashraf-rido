@@ -1,0 +1,87 @@
+/* RESET & GLOBAL */
+* {
+    box-sizing: border-box; /* 🔥 penting biar ukuran sama */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("tampilan.png.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* CARD */
+.card {
+    width: 90%;
+    max-width: 350px;
+    background: rgba(0,0,0,0.85);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+/* INPUT & BUTTON (UKURAN SAMA PERSIS) */
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border: none;
+    font-size: 14px;
+}
+
+/* INPUT STYLE */
+input {
+    border: 2px solid #00ff99;
+    background: #111;
+    color: white;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* BUTTON STYLE */
+button {
+    background: #00ff99;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button.danger {
+    background: red;
+    color: white;
+}
+
+/* GAME AREA */
+#gamePage {
+    width: 100%;
+    text-align: center;
+}
+
+canvas {
+    background: url("papan.png.jpeg");
+    background-size: cover;
+    border: 4px solid #00ff99;
+    margin: 20px auto;
+    display: block;
+}
+
+.playAgain {
+    background: #00ccff;
+}
+
+.backBtn {
+    background: orange;
+    color: black;
+}

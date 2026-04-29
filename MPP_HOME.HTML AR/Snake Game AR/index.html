@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake Unlimited</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="landing" class="card">
+    <h1>🐍 Snake Time</h1>
+
+    <input type="text" id="playerName" placeholder="Masukkan nama pemain">
+    <button onclick="startGame()">🎮 Mulai Game</button>
+
+    <h3>📊 Riwayat Skor</h3>
+    <ul id="scoreHistory"></ul>
+    <button class="danger" onclick="resetHistory()">🗑 Reset Riwayat</button>
+</div>
+
+<div id="gamePage" style="display:none;">
+    <div class="topBar">
+        <p>Player: <b id="playerLabel"></b></p>
+        <p>Skor: <span id="score">0</span></p>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+ <button class="playAgain" onclick="initGame()">🔄 Main Lagi</button>
+ <button class="backBtn" onclick="goBack()">⬅ Kembali</button>
+
+<!-- AUDIO -->
+<audio id="eatSound" src="makan.mp3"></audio>
+<audio id="hitSound" src="Tabrakan.mp3"></audio>
+<audio id="clickSound" src="CLICK.mp3"></audio>
+<audio id="bgMusic" src="background music.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
