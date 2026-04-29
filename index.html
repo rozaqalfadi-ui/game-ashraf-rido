@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Y2K Luxury Game Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron',sans-serif;}
+
+body{
+background:radial-gradient(circle,#140000,#000);
+color:white;
+overflow:hidden;
+}
+
+/* SECTION */
+section{
+width:100%;height:100vh;display:none;
+justify-content:center;align-items:center;
+flex-direction:column;text-align:center;
+padding:20px;
+}
+.active{display:flex;}
+
+/* GLASS */
+.glass{
+background:rgba(255,0,0,0.08);
+border:1px solid rgba(255,100,0,0.4);
+padding:30px;border-radius:20px;
+box-shadow:0 0 60px rgba(255,0,0,0.5);
+width:340px;
+max-height:90vh;
+overflow:auto;
+transition:0.3s;
+}
+
+/* TITLE */
+h1{
+font-size:22px;margin-bottom:15px;
+background:linear-gradient(90deg,#ff0000,#ffaa00);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+/* SUB */
+h2{
+font-size:14px;
+color:#ffaa00;
+margin-top:15px;
+border-bottom:1px solid rgba(255,255,255,0.1);
+padding-bottom:5px;
+}
+
+/* TEXT */
+p{
+font-size:11px;
+color:#ccc;
+line-height:1.6;
+}
+
+/* BUTTON */
+.btn{
+padding:10px 18px;
+border:none;border-radius:20px;
+background:linear-gradient(90deg,#ff0000,#ffaa00);
+color:white;cursor:pointer;
+margin-top:10px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px red;
+}
+
+/* CARD */
+.stack{display:flex;flex-direction:column;gap:15px;}
+
+.card{
+background:rgba(255,0,0,0.1);
+padding:15px;border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px red;
+}
+
+.icon{font-size:26px;margin-bottom:5px;}
+
+/* LINK */
+.rules-link{
+margin-top:12px;
+color:#ffaa00;
+cursor:pointer;
+transition:0.3s;
+}
+
+.rules-link:hover{
+text-shadow:0 0 10px orange;
+}
+
+/* CREDIT */
+.credit{
+position:absolute;bottom:10px;font-size:10px;color:#aaa;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:linear-gradient(135deg,#ff0000,#ffaa00);
+border:none;
+padding:12px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 0 15px red;
+color:white;
+font-size:12px;
+transition:0.3s;
+}
+
+.music-btn:hover{
+transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- LANDING -->
+<section id="landing" class="active">
+<div class="glass">
+<h1>Y2K GAME HUB</h1>
+<p>Enter the Premium Game Experience</p>
+<button class="btn" onclick="goToGames(); playClick()">PLAY NOW</button>
+</div>
+<div class="credit">Alfa Ridho & Ashraff Wira Susanto</div>
+</section>
+
+<!-- GAME -->
+<section id="games">
+<div class="glass">
+
+<h1>SELECT GAME 🎮</h1>
+
+<div class="stack">
+
+<div class="card">
+<div class="icon">❌⭕</div>
+<p>Tic Tac Toe</p>
+<a href="/mpp/XOX AR/index.html">
+<button class="btn" onclick="playClick()">PLAY</button>
+</a>
+</div>
+
+<div class="card">
+<div class="icon">🐍</div>
+<p>Snake Game</p>
+<a href="/mpp/Snake Game AR/index.html">
+<button class="btn" onclick="playClick()">PLAY</button>
+</a>
+</div>
+
+</div>
+
+<p class="rules-link" onclick="goToRules(); playClick()">📜 View Rules & Terms</p>
+
+<button class="btn" onclick="goToLanding(); playClick()">BACK</button>
+
+</div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+<div class="glass">
+
+<h1>GAME INFORMATION 📜</h1>
+
+<h2>🎮 GAME RULES</h2>
+<p>
+<b>❌⭕ Tic Tac Toe</b><br>
+- 2 pemain atau vs AI<br>
+- 3 simbol sejajar = menang<br>
+- Bisa horizontal, vertikal, diagonal<br>
+- Full tanpa pemenang = seri<br><br>
+
+<b>🐍 Snake Game</b><br>
+- Makan buah = tambah skor<br>
+- Hindari tembok & tubuh sendiri<br>
+- Tabrakan = game over<br>
+</p>
+
+<h2>📌 PLAYER TERMS & INFO</h2>
+<p>
+- Game ini dibuat untuk <b>hiburan dan seru-seruan</b><br>
+- Tidak ada unsur kompetisi resmi atau hadiah nyata<br>
+- Semua skor hanya sebagai pencapaian pribadi pemain<br>
+- Dilarang menggunakan cheat atau manipulasi sistem<br>
+- Pengalaman bermain bisa berbeda tergantung perangkat<br>
+- Game ini tidak menyimpan data penting secara permanen<br>
+- Developer tidak bertanggung jawab atas kehilangan progres<br>
+- Disarankan bermain dengan santai dan tidak berlebihan<br>
+- Dengan memainkan game ini, pemain dianggap setuju dengan semua ketentuan<br>
+</p>
+
+<button class="btn" onclick="goToGames(); playClick()">⬅ BACK</button>
+
+</div>
+</section>
+
+<!-- AUDIO -->
+<audio id="bgMusic" loop>
+<source src="SO" type="audio/mpeg">
+</audio>
+
+<audio id="clickSound">
+<source src="CLICK.wav" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" class="music-btn" onclick="toggleMusic()">🔇</button>
+
+<script>
+const landing=document.getElementById("landing");
+const games=document.getElementById("games");
+const rules=document.getElementById("rules");
+
+function goToLanding(){
+landing.classList.add("active");
+games.classList.remove("active");
+rules.classList.remove("active");
+}
+
+function goToGames(){
+landing.classList.remove("active");
+games.classList.add("active");
+rules.classList.remove("active");
+}
+
+function goToRules(){
+landing.classList.remove("active");
+games.classList.remove("active");
+rules.classList.add("active");
+}
+
+/* AUDIO SYSTEM FIX */
+const bgMusic=document.getElementById("bgMusic");
+const clickSound=document.getElementById("clickSound");
+const musicBtn=document.getElementById("musicBtn");
+
+let isPlaying=false;
+
+/* autoplay setelah klik pertama */
+document.addEventListener("click",()=>{
+if(!isPlaying){
+bgMusic.play();
+musicBtn.innerText="🎵";
+isPlaying=true;
+}
+},{once:true});
+
+function toggleMusic(){
+if(bgMusic.paused){
+bgMusic.play();
+musicBtn.innerText="🎵";
+}else{
+bgMusic.pause();
+musicBtn.innerText="🔇";
+}
+}
+
+function playClick(){
+clickSound.currentTime=0;
+clickSound.play();
+}
+</script>
+
+</body>
+</html>
